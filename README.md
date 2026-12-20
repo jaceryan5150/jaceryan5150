@@ -8,6 +8,8 @@ The domain changes every time — oilfield dispatch, construction contract-risk,
 
 A lot of that work is instrumentation — building the part of a system that proves what's real: a check that fails the build when the output is wrong, a test that throws out its own best-looking answer when it can't back it up, a readout that makes a system report honestly on its own state. That's a method, not the point. The point is the customer keeps the capability after I leave.
 
+I came to engineering through neuroscience (BS, Baylor). Precision estimation and prediction-error gating — how the brain decides which signals to trust — are where my instinct for building systems that calibrate their own confidence, and say when they can't back a claim, comes from. The science is the source; the engineering is the deliverable.
+
 ### The receipt
 One flagship engagement: I rebuilt an inherited Express/MongoDB dispatch monorepo into a clean **Fastify · Drizzle · PostgreSQL + React 19** platform as the forward-deployed engineer. ~2,025 of ~2,085 production commits (97%) over 8 months — 59 migrations, 527 test files, 28 built-in diagnostics you can query from a URL.
 
