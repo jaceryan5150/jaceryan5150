@@ -25,11 +25,12 @@ Then I handed it over: a lineage review gate, an operator handbook, and 12 failu
 ### Read it yourself — no NDA, no walkthrough
 **→ [Full case studies: `jaceryan5150/portfolio`](https://github.com/jaceryan5150/portfolio)** — git-grounded and client-anonymized, across all five domains.
 
-Two of these run on synthetic data and show the method in code you can execute right now:
+Three of these run on synthetic data and show the method in code you can execute right now:
 
 | Repo | What it shows |
 |------|------------|
 | [**reconciliation-engine-demo**](https://github.com/jaceryan5150/reconciliation-engine-demo) | A reconciliation engine where a wrong match fails the build. `moneyscalar demo` → *"zero false promotes."* The system refuses to look right while being wrong. |
+| [**authority-drift-demo**](https://github.com/jaceryan5150/authority-drift-demo) | A companion to the reconciliation engine for a quieter failure: an alias that was right when it was learned and silently went stale. The detector contests and demotes the stale authority instead of resolving it at face value. |
 | [**causal-forensics-eval**](https://github.com/jaceryan5150/causal-forensics-eval) | A root-cause eval that kills its own best-looking findings — walks Pearl's ladder of causation, throws out the planted false leads, and keeps the real causes. |
 
 More public work:
